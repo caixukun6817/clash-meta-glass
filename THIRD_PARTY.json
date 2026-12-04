@@ -1,6 +1,6 @@
 {
   "reviewed": true,
-  "scope": "Private source snapshot and self-built Glass APK; declared and resolved Android dependencies, retained upstream notices. Not a complete native engine SBOM.",
+  "scope": "Source snapshot and self-built Glass APK; declared and resolved Android dependencies, retained upstream notices. Not a complete native engine SBOM.",
   "items": [
     {
       "name": "Clash Meta for Android",
@@ -39,7 +39,7 @@
         "app/src/main/assets/licenses/Upstream-NOTICE.txt"
       ],
       "legacyUrl": "https://github.com/MetaCubeX/Clash.Meta",
-      "scope": "Private archival copy; native reproducibility and individual geodata provenance remain documented limitations."
+      "scope": "Prebuilt native runtime; native reproducibility and individual geodata provenance remain documented limitations."
     },
     {
       "name": "Miuix",

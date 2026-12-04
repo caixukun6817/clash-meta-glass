@@ -31,4 +31,4 @@ Glass 基于下列项目构建。原作者的版权、许可证和已有声明�
 
 [THIRD_PARTY.json](THIRD_PARTY.json) 为机器可读清单，[实际 Android 运行时依赖](publication/runtime-dependencies.json) 记录解析后的版本。Go 的 `go.mod` / `go.sum` 随源码保存，但当前构建没有从这些清单重新编译预构建内核；不能据此推断它们构成 APK 内核的完整物料清单。
 
-预编译原生库和地理数据沿用输入的 CMFA 2.11.37.Meta APK，条目哈希在 [运行库记录](app/src/main/assets/licenses/runtime-check.json) 中。原生源码精确提交及地理数据各自的完整来源链未由输入材料提供。本仓库用于私有备份，未将这些限制表述为已完成的公开分发许可核验；公开分发前需补足相应来源及许可条件。
+预编译原生库和地理数据沿用 CMFA 2.11.37.Meta 原包，条目哈希见 [运行库记录](app/src/main/assets/licenses/runtime-check.json)。目前仍缺少与预编译库对应的精确源码提交，以及各项地理数据的完整来源记录；这些来源及相应许可条件仍需补充，当前清单不代表已完成全部分发条件的核查。

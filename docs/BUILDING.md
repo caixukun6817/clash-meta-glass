@@ -9,9 +9,9 @@
 
 本次在 Android ARM64 上的 Ubuntu proot 中完成构建。以下为恢复源码的必要前提；没有在全新机器上重新验证整套流程。
 
-## 备份包含与排除
+## 源码范围
 
-仓库包含六个 Android 模块的源码、资源、Gradle 配置、依赖版本目录和许可证。签名材料、个人配置、机器 SDK 路径、Gradle 缓存、依赖 JAR、原生库和地理数据二进制不作为源码上传。编译完成的 Glass APK 单独放在 Release 草稿资产中。
+仓库包含六个 Android 模块的源码、资源、Gradle 配置、依赖版本目录和许可证。签名材料、个人配置、机器 SDK 路径、Gradle 缓存、依赖 JAR、原生库和地理数据二进制未包含在源码中。编译好的安装包见 [Glass.8 Release](https://github.com/caixukun6817/clash-meta-glass/releases/tag/v2.11.37-glass.8)。
 
 恢复构建需要自行配置 SDK 与构建工具，不应把本机私钥或订阅写入仓库。
 
