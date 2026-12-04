@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+    <data>
+        <variable name="surface" type="com.github.kr328.clash.design.ui.Surface" />
+    </data>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="@{surface.insets.start}"
+        android:paddingTop="@{surface.insets.top}"
+        android:paddingEnd="@{surface.insets.end}"
+        android:paddingBottom="@{surface.insets.bottom}"
+        android:background="?attr/glassColorBackground">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingEnd="@dimen/glass_page_gutter"
+            android:minHeight="64dp">
+            <ImageView
+                android:id="@+id/close_view"
+                android:layout_width="@dimen/glass_touch_target"
+                android:layout_height="@dimen/glass_touch_target"
+                android:layout_margin="4dp"
+                android:background="@drawable/glass_ripple"
+                android:clickable="true"
+                android:contentDescription="@string/close"
+                android:focusable="true"
+                android:padding="12dp"
+                android:src="@drawable/ic_baseline_close" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/keyword_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/keyword"
+                android:singleLine="true"
+                android:includeFontPadding="false"
+                android:background="@drawable/glass_input"
+                android:minHeight="@dimen/glass_touch_target"
+                android:textSize="14sp"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="10dp"
+                android:textColor="?attr/glassColorTextPrimary"
+                android:textColorHint="?attr/glassColorTextSecondary" />
+        </LinearLayout>
+        <com.github.kr328.clash.design.view.AppRecyclerView
+            android:id="@+id/main_list"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:clipToPadding="false"
+            android:paddingBottom="@dimen/dialog_padding"
+            android:layout_weight="1"
+            android:paddingHorizontal="@dimen/glass_page_gutter" />
+    </LinearLayout>
+</layout>

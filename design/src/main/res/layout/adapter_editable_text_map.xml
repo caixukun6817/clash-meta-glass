@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="@dimen/item_padding_vertical"
+        android:paddingStart="@dimen/item_header_margin"
+        android:paddingEnd="@dimen/item_tailing_margin"
+        android:layout_marginVertical="@dimen/glass_row_gap"
+        android:background="@drawable/glass_row"
+        android:elevation="0dp"
+        android:minHeight="@dimen/glass_touch_target">
+        <TextView
+            android:id="@+id/key_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@id/delete_view"
+            android:textAppearance="@style/GlassTextBody"
+            android:includeFontPadding="false" />
+        <TextView
+            android:id="@+id/value_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/key_view"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@id/delete_view"
+            android:textAppearance="@style/GlassTextSummary"
+            android:includeFontPadding="false"
+            android:layout_marginTop="3dp" />
+        <ImageView
+            android:id="@+id/delete_view"
+            android:layout_width="@dimen/glass_touch_target"
+            android:layout_height="@dimen/glass_touch_target"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/glass_ripple"
+            android:clickable="true"
+            android:contentDescription="@string/delete"
+            android:focusable="true"
+            android:padding="12dp"
+            android:src="@drawable/ic_baseline_close" />
+    </RelativeLayout>
+</layout>

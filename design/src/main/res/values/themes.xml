@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppBottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@drawable/bg_bottom_sheet</item>
+        <item name="android:elevation">0dp</item>
+        <item name="shapeAppearanceOverlay">@style/GlassShape</item>
+    </style>
+
+    <style name="AppFullScreenDialogLightBase" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="paddingRightSystemWindowInsets">false</item>
+        <item name="paddingBottomSystemWindowInsets">false</item>
+        <item name="paddingLeftSystemWindowInsets">false</item>
+
+        <item name="colorPrimary">@color/color_clash_light</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorControlNormal">?attr/glassColorTextPrimary</item>
+        <item name="colorClashStopped">@color/color_light_clash_stopped</item>
+        <item name="colorControlDisabled">@color/color_light_control_disabled</item>
+
+        <item name="colorPrimaryDark">?attr/colorPrimary</item>
+        <item name="colorSecondary">?attr/colorPrimary</item>
+        <item name="colorOnSecondary">?attr/colorOnPrimary</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/glassColorTextPrimary</item>
+        <item name="android:windowBackground">?attr/glassColorBackground</item>
+        <item name="colorSurface">?attr/glassColorSurface</item>
+        <item name="colorOnSurface">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorPrimary">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorSecondary">?attr/glassColorTextSecondary</item>
+        <item name="android:textColorHint">?attr/glassColorTextSecondary</item>
+        <item name="android:colorBackground">?attr/glassColorBackground</item>
+        <item name="colorControlHighlight">?attr/glassColorRipple</item>
+        <item name="materialAlertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogStyle">@style/GlassAlertDialogStyle</item>
+        <item name="materialCardViewStyle">@style/GlassMaterialCard</item>
+        <item name="materialButtonStyle">@style/GlassButton</item>
+        <item name="buttonBarPositiveButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNegativeButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNeutralButtonStyle">@style/GlassButtonText</item>
+        <item name="textInputStyle">@style/GlassTextInputLayout</item>
+        <item name="editTextStyle">@style/GlassEditText</item>
+        <item name="switchStyle">@style/GlassSwitch</item>
+        <item name="checkboxStyle">@style/GlassCheckBox</item>
+        <item name="radioButtonStyle">@style/GlassRadioButton</item>
+        <item name="popupMenuStyle">@style/GlassPopupMenu</item>
+        <item name="listPopupWindowStyle">@style/GlassListPopupWindow</item>
+        <item name="dropDownListViewStyle">@style/GlassDropDownList</item>
+        <item name="textAppearanceLargePopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceSmallPopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceBody1">@style/GlassTextBody</item>
+        <item name="textAppearanceBody2">@style/GlassTextSummary</item>
+        <item name="textAppearanceCaption">@style/GlassTextCaption</item>
+        <item name="textAppearanceHeadline6">@style/GlassTextTitle</item>
+        <item name="shapeAppearanceSmallComponent">@style/GlassShapeInput</item>
+        <item name="shapeAppearanceMediumComponent">@style/GlassShape</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="glassColorBackground">@color/color_light_background</item>
+        <item name="glassColorSurface">@color/glass_light_surface</item>
+        <item name="glassColorTextPrimary">@color/glass_light_text_primary</item>
+        <item name="glassColorTextSecondary">@color/glass_light_text_secondary</item>
+        <item name="glassColorStroke">@color/glass_light_stroke</item>
+        <item name="glassColorAccent">@color/color_clash_light</item>
+        <item name="glassColorAccentSoft">@color/glass_light_accent_soft</item>
+        <item name="glassColorRipple">@color/glass_light_ripple</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="AppFullScreenDialogDarkBase" parent="Theme.MaterialComponents.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="paddingRightSystemWindowInsets">false</item>
+        <item name="paddingBottomSystemWindowInsets">false</item>
+        <item name="paddingLeftSystemWindowInsets">false</item>
+
+        <item name="colorPrimary">@color/color_clash_dark</item>
+        <item name="colorOnPrimary">@color/color_dark_background</item>
+        <item name="colorSurface">?attr/glassColorSurface</item>
+        <item name="colorControlDisabled">@color/color_dark_control_disabled</item>
+        <item name="android:windowBackground">?attr/glassColorBackground</item>
+
+        <item name="colorPrimaryDark">?attr/colorPrimary</item>
+        <item name="colorSecondary">?attr/colorPrimary</item>
+        <item name="colorOnSecondary">?attr/colorOnPrimary</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="colorClashStopped">@color/glass_dark_text_secondary</item>
+        <item name="android:textColor">?attr/glassColorTextPrimary</item>
+        <item name="colorOnSurface">?attr/glassColorTextPrimary</item>
+        <item name="colorControlNormal">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorPrimary">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorSecondary">?attr/glassColorTextSecondary</item>
+        <item name="android:textColorHint">?attr/glassColorTextSecondary</item>
+        <item name="android:colorBackground">?attr/glassColorBackground</item>
+        <item name="colorControlHighlight">?attr/glassColorRipple</item>
+        <item name="materialAlertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogStyle">@style/GlassAlertDialogStyle</item>
+        <item name="materialCardViewStyle">@style/GlassMaterialCard</item>
+        <item name="materialButtonStyle">@style/GlassButton</item>
+        <item name="buttonBarPositiveButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNegativeButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNeutralButtonStyle">@style/GlassButtonText</item>
+        <item name="textInputStyle">@style/GlassTextInputLayout</item>
+        <item name="editTextStyle">@style/GlassEditText</item>
+        <item name="switchStyle">@style/GlassSwitch</item>
+        <item name="checkboxStyle">@style/GlassCheckBox</item>
+        <item name="radioButtonStyle">@style/GlassRadioButton</item>
+        <item name="popupMenuStyle">@style/GlassPopupMenu</item>
+        <item name="listPopupWindowStyle">@style/GlassListPopupWindow</item>
+        <item name="dropDownListViewStyle">@style/GlassDropDownList</item>
+        <item name="textAppearanceLargePopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceSmallPopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceBody1">@style/GlassTextBody</item>
+        <item name="textAppearanceBody2">@style/GlassTextSummary</item>
+        <item name="textAppearanceCaption">@style/GlassTextCaption</item>
+        <item name="textAppearanceHeadline6">@style/GlassTextTitle</item>
+        <item name="shapeAppearanceSmallComponent">@style/GlassShapeInput</item>
+        <item name="shapeAppearanceMediumComponent">@style/GlassShape</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="glassColorBackground">@color/color_dark_background</item>
+        <item name="glassColorSurface">@color/color_dark_surface</item>
+        <item name="glassColorTextPrimary">@color/glass_dark_text_primary</item>
+        <item name="glassColorTextSecondary">@color/glass_dark_text_secondary</item>
+        <item name="glassColorStroke">@color/glass_dark_stroke</item>
+        <item name="glassColorAccent">@color/color_clash_dark</item>
+        <item name="glassColorAccentSoft">@color/glass_dark_accent_soft</item>
+        <item name="glassColorRipple">@color/glass_dark_ripple</item>
+        <item name="colorError">@color/glass_dark_error</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="AppFullScreenDialogLight" parent="AppFullScreenDialogLightBase">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/color_system_ui_overlay</item>
+    </style>
+
+    <style name="AppFullScreenDialogDark" parent="AppFullScreenDialogDarkBase">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="AppBottomSheetDialogLightBase" parent="Theme.MaterialComponents.Light.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="paddingRightSystemWindowInsets">false</item>
+        <item name="paddingBottomSystemWindowInsets">false</item>
+        <item name="paddingLeftSystemWindowInsets">false</item>
+
+        <item name="colorPrimary">@color/color_clash_light</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorControlNormal">?attr/glassColorTextPrimary</item>
+        <item name="colorClashStopped">@color/color_light_clash_stopped</item>
+        <item name="colorControlDisabled">@color/color_light_control_disabled</item>
+
+        <item name="colorPrimaryDark">?attr/colorPrimary</item>
+        <item name="colorSecondary">?attr/colorPrimary</item>
+        <item name="colorOnSecondary">?attr/colorOnPrimary</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/glassColorTextPrimary</item>
+
+        <item name="bottomSheetStyle">@style/AppBottomSheetStyle</item>
+        <item name="colorSurface">?attr/glassColorSurface</item>
+        <item name="colorOnSurface">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorPrimary">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorSecondary">?attr/glassColorTextSecondary</item>
+        <item name="android:textColorHint">?attr/glassColorTextSecondary</item>
+        <item name="android:colorBackground">?attr/glassColorBackground</item>
+        <item name="colorControlHighlight">?attr/glassColorRipple</item>
+        <item name="materialAlertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogStyle">@style/GlassAlertDialogStyle</item>
+        <item name="materialCardViewStyle">@style/GlassMaterialCard</item>
+        <item name="materialButtonStyle">@style/GlassButton</item>
+        <item name="buttonBarPositiveButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNegativeButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNeutralButtonStyle">@style/GlassButtonText</item>
+        <item name="textInputStyle">@style/GlassTextInputLayout</item>
+        <item name="editTextStyle">@style/GlassEditText</item>
+        <item name="switchStyle">@style/GlassSwitch</item>
+        <item name="checkboxStyle">@style/GlassCheckBox</item>
+        <item name="radioButtonStyle">@style/GlassRadioButton</item>
+        <item name="popupMenuStyle">@style/GlassPopupMenu</item>
+        <item name="listPopupWindowStyle">@style/GlassListPopupWindow</item>
+        <item name="dropDownListViewStyle">@style/GlassDropDownList</item>
+        <item name="textAppearanceLargePopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceSmallPopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceBody1">@style/GlassTextBody</item>
+        <item name="textAppearanceBody2">@style/GlassTextSummary</item>
+        <item name="textAppearanceCaption">@style/GlassTextCaption</item>
+        <item name="textAppearanceHeadline6">@style/GlassTextTitle</item>
+        <item name="shapeAppearanceSmallComponent">@style/GlassShapeInput</item>
+        <item name="shapeAppearanceMediumComponent">@style/GlassShape</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">?attr/glassColorBackground</item>
+        <item name="glassColorBackground">@color/color_light_background</item>
+        <item name="glassColorSurface">@color/glass_light_surface</item>
+        <item name="glassColorTextPrimary">@color/glass_light_text_primary</item>
+        <item name="glassColorTextSecondary">@color/glass_light_text_secondary</item>
+        <item name="glassColorStroke">@color/glass_light_stroke</item>
+        <item name="glassColorAccent">@color/color_clash_light</item>
+        <item name="glassColorAccentSoft">@color/glass_light_accent_soft</item>
+        <item name="glassColorRipple">@color/glass_light_ripple</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="AppBottomSheetDialogDarkBase" parent="Theme.MaterialComponents.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="paddingRightSystemWindowInsets">false</item>
+        <item name="paddingBottomSystemWindowInsets">false</item>
+        <item name="paddingLeftSystemWindowInsets">false</item>
+
+        <item name="colorPrimary">@color/color_clash_dark</item>
+        <item name="colorOnPrimary">@color/color_dark_background</item>
+        <item name="colorSurface">?attr/glassColorSurface</item>
+        <item name="colorControlDisabled">@color/color_dark_control_disabled</item>
+
+        <item name="colorPrimaryDark">?attr/colorPrimary</item>
+        <item name="colorSecondary">?attr/colorPrimary</item>
+        <item name="colorOnSecondary">?attr/colorOnPrimary</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="colorClashStopped">@color/glass_dark_text_secondary</item>
+        <item name="android:textColor">?attr/glassColorTextPrimary</item>
+
+        <item name="bottomSheetStyle">@style/AppBottomSheetStyle</item>
+        <item name="colorOnSurface">?attr/glassColorTextPrimary</item>
+        <item name="colorControlNormal">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorPrimary">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorSecondary">?attr/glassColorTextSecondary</item>
+        <item name="android:textColorHint">?attr/glassColorTextSecondary</item>
+        <item name="android:colorBackground">?attr/glassColorBackground</item>
+        <item name="colorControlHighlight">?attr/glassColorRipple</item>
+        <item name="materialAlertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogStyle">@style/GlassAlertDialogStyle</item>
+        <item name="materialCardViewStyle">@style/GlassMaterialCard</item>
+        <item name="materialButtonStyle">@style/GlassButton</item>
+        <item name="buttonBarPositiveButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNegativeButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNeutralButtonStyle">@style/GlassButtonText</item>
+        <item name="textInputStyle">@style/GlassTextInputLayout</item>
+        <item name="editTextStyle">@style/GlassEditText</item>
+        <item name="switchStyle">@style/GlassSwitch</item>
+        <item name="checkboxStyle">@style/GlassCheckBox</item>
+        <item name="radioButtonStyle">@style/GlassRadioButton</item>
+        <item name="popupMenuStyle">@style/GlassPopupMenu</item>
+        <item name="listPopupWindowStyle">@style/GlassListPopupWindow</item>
+        <item name="dropDownListViewStyle">@style/GlassDropDownList</item>
+        <item name="textAppearanceLargePopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceSmallPopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceBody1">@style/GlassTextBody</item>
+        <item name="textAppearanceBody2">@style/GlassTextSummary</item>
+        <item name="textAppearanceCaption">@style/GlassTextCaption</item>
+        <item name="textAppearanceHeadline6">@style/GlassTextTitle</item>
+        <item name="shapeAppearanceSmallComponent">@style/GlassShapeInput</item>
+        <item name="shapeAppearanceMediumComponent">@style/GlassShape</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">?attr/glassColorBackground</item>
+        <item name="glassColorBackground">@color/color_dark_background</item>
+        <item name="glassColorSurface">@color/color_dark_surface</item>
+        <item name="glassColorTextPrimary">@color/glass_dark_text_primary</item>
+        <item name="glassColorTextSecondary">@color/glass_dark_text_secondary</item>
+        <item name="glassColorStroke">@color/glass_dark_stroke</item>
+        <item name="glassColorAccent">@color/color_clash_dark</item>
+        <item name="glassColorAccentSoft">@color/glass_dark_accent_soft</item>
+        <item name="glassColorRipple">@color/glass_dark_ripple</item>
+        <item name="colorError">@color/glass_dark_error</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="AppBottomSheetDialogLight" parent="AppBottomSheetDialogLightBase">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/color_system_ui_overlay</item>
+    </style>
+
+    <style name="AppBottomSheetDialogDark" parent="AppBottomSheetDialogDarkBase">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="AppThemeLightBase" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">?attr/glassColorBackground</item>
+        <item name="android:ambientShadowAlpha">0.08</item>
+        <item name="android:spotShadowAlpha">0.08</item>
+
+        <item name="colorPrimary">@color/color_clash_light</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorControlNormal">?attr/glassColorTextPrimary</item>
+        <item name="colorClashStopped">@color/color_light_clash_stopped</item>
+        <item name="colorControlDisabled">@color/color_light_control_disabled</item>
+
+        <item name="colorPrimaryDark">?attr/colorPrimary</item>
+        <item name="colorSecondary">?attr/colorPrimary</item>
+        <item name="colorOnSecondary">?attr/colorOnPrimary</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="colorLogo">?attr/colorControlActivated</item>
+        <item name="android:textColor">?attr/glassColorTextPrimary</item>
+
+        <item name="bottomSheetDialogTheme">@style/AppBottomSheetDialogLight</item>
+        <item name="fullScreenDialogTheme">@style/AppFullScreenDialogLight</item>
+        <item name="colorSurface">?attr/glassColorSurface</item>
+        <item name="colorOnSurface">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorPrimary">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorSecondary">?attr/glassColorTextSecondary</item>
+        <item name="android:textColorHint">?attr/glassColorTextSecondary</item>
+        <item name="android:colorBackground">?attr/glassColorBackground</item>
+        <item name="colorControlHighlight">?attr/glassColorRipple</item>
+        <item name="materialAlertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogStyle">@style/GlassAlertDialogStyle</item>
+        <item name="materialCardViewStyle">@style/GlassMaterialCard</item>
+        <item name="materialButtonStyle">@style/GlassButton</item>
+        <item name="buttonBarPositiveButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNegativeButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNeutralButtonStyle">@style/GlassButtonText</item>
+        <item name="textInputStyle">@style/GlassTextInputLayout</item>
+        <item name="editTextStyle">@style/GlassEditText</item>
+        <item name="switchStyle">@style/GlassSwitch</item>
+        <item name="checkboxStyle">@style/GlassCheckBox</item>
+        <item name="radioButtonStyle">@style/GlassRadioButton</item>
+        <item name="popupMenuStyle">@style/GlassPopupMenu</item>
+        <item name="listPopupWindowStyle">@style/GlassListPopupWindow</item>
+        <item name="dropDownListViewStyle">@style/GlassDropDownList</item>
+        <item name="textAppearanceLargePopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceSmallPopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceBody1">@style/GlassTextBody</item>
+        <item name="textAppearanceBody2">@style/GlassTextSummary</item>
+        <item name="textAppearanceCaption">@style/GlassTextCaption</item>
+        <item name="textAppearanceHeadline6">@style/GlassTextTitle</item>
+        <item name="shapeAppearanceSmallComponent">@style/GlassShapeInput</item>
+        <item name="shapeAppearanceMediumComponent">@style/GlassShape</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="glassColorBackground">@color/color_light_background</item>
+        <item name="glassColorSurface">@color/glass_light_surface</item>
+        <item name="glassColorTextPrimary">@color/glass_light_text_primary</item>
+        <item name="glassColorTextSecondary">@color/glass_light_text_secondary</item>
+        <item name="glassColorStroke">@color/glass_light_stroke</item>
+        <item name="glassColorAccent">@color/color_clash_light</item>
+        <item name="glassColorAccentSoft">@color/glass_light_accent_soft</item>
+        <item name="glassColorRipple">@color/glass_light_ripple</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="AppThemeDarkBase" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">?attr/glassColorBackground</item>
+        <item name="android:ambientShadowAlpha">0.08</item>
+        <item name="android:spotShadowAlpha">0.08</item>
+
+        <item name="colorPrimary">@color/color_clash_dark</item>
+        <item name="colorOnPrimary">@color/color_dark_background</item>
+        <item name="colorSurface">?attr/glassColorSurface</item>
+        <item name="colorControlNormal">?attr/glassColorTextPrimary</item>
+        <item name="colorControlDisabled">@color/color_dark_control_disabled</item>
+
+        <item name="colorPrimaryDark">?attr/colorPrimary</item>
+        <item name="colorSecondary">?attr/colorPrimary</item>
+        <item name="colorOnSecondary">?attr/colorOnPrimary</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="colorClashStopped">@color/glass_dark_text_secondary</item>
+        <item name="colorLogo">?attr/colorControlNormal</item>
+        <item name="android:textColor">?attr/glassColorTextPrimary</item>
+
+        <item name="bottomSheetDialogTheme">@style/AppBottomSheetDialogDark</item>
+        <item name="fullScreenDialogTheme">@style/AppFullScreenDialogDark</item>
+        <item name="colorOnSurface">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorPrimary">?attr/glassColorTextPrimary</item>
+        <item name="android:textColorSecondary">?attr/glassColorTextSecondary</item>
+        <item name="android:textColorHint">?attr/glassColorTextSecondary</item>
+        <item name="android:colorBackground">?attr/glassColorBackground</item>
+        <item name="colorControlHighlight">?attr/glassColorRipple</item>
+        <item name="materialAlertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogTheme">@style/GlassMaterialAlertDialog</item>
+        <item name="alertDialogStyle">@style/GlassAlertDialogStyle</item>
+        <item name="materialCardViewStyle">@style/GlassMaterialCard</item>
+        <item name="materialButtonStyle">@style/GlassButton</item>
+        <item name="buttonBarPositiveButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNegativeButtonStyle">@style/GlassButtonText</item>
+        <item name="buttonBarNeutralButtonStyle">@style/GlassButtonText</item>
+        <item name="textInputStyle">@style/GlassTextInputLayout</item>
+        <item name="editTextStyle">@style/GlassEditText</item>
+        <item name="switchStyle">@style/GlassSwitch</item>
+        <item name="checkboxStyle">@style/GlassCheckBox</item>
+        <item name="radioButtonStyle">@style/GlassRadioButton</item>
+        <item name="popupMenuStyle">@style/GlassPopupMenu</item>
+        <item name="listPopupWindowStyle">@style/GlassListPopupWindow</item>
+        <item name="dropDownListViewStyle">@style/GlassDropDownList</item>
+        <item name="textAppearanceLargePopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceSmallPopupMenu">@style/GlassTextBody</item>
+        <item name="textAppearanceBody1">@style/GlassTextBody</item>
+        <item name="textAppearanceBody2">@style/GlassTextSummary</item>
+        <item name="textAppearanceCaption">@style/GlassTextCaption</item>
+        <item name="textAppearanceHeadline6">@style/GlassTextTitle</item>
+        <item name="shapeAppearanceSmallComponent">@style/GlassShapeInput</item>
+        <item name="shapeAppearanceMediumComponent">@style/GlassShape</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="glassColorBackground">@color/color_dark_background</item>
+        <item name="glassColorSurface">@color/color_dark_surface</item>
+        <item name="glassColorTextPrimary">@color/glass_dark_text_primary</item>
+        <item name="glassColorTextSecondary">@color/glass_dark_text_secondary</item>
+        <item name="glassColorStroke">@color/glass_dark_stroke</item>
+        <item name="glassColorAccent">@color/color_clash_dark</item>
+        <item name="glassColorAccentSoft">@color/glass_dark_accent_soft</item>
+        <item name="glassColorRipple">@color/glass_dark_ripple</item>
+        <item name="colorError">@color/glass_dark_error</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="AppThemeLight" parent="AppThemeLightBase">
+        <item name="android:statusBarColor">@color/color_system_ui_overlay</item>
+        <item name="android:navigationBarColor">@color/color_system_ui_overlay</item>
+    </style>
+
+    <style name="AppThemeDark" parent="AppThemeDarkBase">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

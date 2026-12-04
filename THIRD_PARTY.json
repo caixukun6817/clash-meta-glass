@@ -1,0 +1,219 @@
+{
+  "reviewed": true,
+  "scope": "Private source snapshot and self-built Glass APK; declared and resolved Android dependencies, retained upstream notices. Not a complete native engine SBOM.",
+  "items": [
+    {
+      "name": "Clash Meta for Android",
+      "author": "MetaCubeX contributors; original Clash for Android contributors",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+      "version": "2.11.37.Meta input APK; source ZIP SHA-256 824bc3e61c389c02bb28a54b339829167e154ab568f3d881c503058c2cb699ba",
+      "license": "GPL-3.0",
+      "modified": "Glass Compose UI, node grid and sorting, appearance persistence, DNS controls and read-only traffic interface; original files and icons otherwise retained.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "LICENSE",
+        "NOTICE",
+        "docs/UPSTREAM_README.md"
+      ],
+      "historicalSource": "https://github.com/Kr328/ClashForAndroid",
+      "historicalSourceAvailability": "Original repository returned HTTP 404 when checked.",
+      "sourceCommit": "not present in supplied source ZIP",
+      "inputApkSha256": "84be4f17a166a966828f1674a5e9a063211e855c6d066d660c72fc7489b053a4",
+      "retainedAssets": "Upstream app icons and APK runtime/geodata retained; no independent relicensing of these assets is claimed."
+    },
+    {
+      "name": "mihomo / Clash.Meta native runtime",
+      "author": "MetaCubeX and upstream contributors",
+      "url": "https://github.com/MetaCubeX/mihomo",
+      "version": "Unmodified libclash.so/libbridge.so from CMFA 2.11.37.Meta; exact native source commit unavailable",
+      "license": "GPL-3.0 (notices retained from input distribution; not inferred from current branch metadata)",
+      "modified": "Native library bytes not modified or rebuilt. This repository does not vendor a complete native source tree.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "LICENSE",
+        "NOTICE",
+        "app/src/main/assets/licenses/Upstream-NOTICE.txt"
+      ],
+      "legacyUrl": "https://github.com/MetaCubeX/Clash.Meta",
+      "scope": "Private archival copy; native reproducibility and individual geodata provenance remain documented limitations."
+    },
+    {
+      "name": "Miuix",
+      "author": "YuKongA and Miuix contributors",
+      "url": "https://github.com/compose-miuix-ui/miuix",
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "modified": "Library unmodified; consumed for cards, switches and themes.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "docs/LICENSE-Apache-2.0.txt",
+        "app/src/main/assets/licenses/Miuix-Apache-2.0.txt"
+      ],
+      "originalProjectUrl": "https://github.com/miuix-kotlin-multiplatform/miuix",
+      "pom": "https://repo.maven.apache.org/maven2/top/yukonga/miuix/kmp/miuix-android/0.3.0/miuix-android-0.3.0.pom"
+    },
+    {
+      "name": "AndroidX / Jetpack Compose / Material icons",
+      "author": "Android Open Source Project contributors",
+      "url": "https://github.com/androidx/androidx",
+      "version": "Compose BOM 2024.12.01; activity-compose 1.9.3; resolved artifacts in publication/runtime-dependencies.json",
+      "license": "Apache-2.0",
+      "modified": "Unmodified Maven dependencies.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "NOTICE",
+        "docs/LICENSE-Apache-2.0.txt"
+      ]
+    },
+    {
+      "name": "Material Components for Android",
+      "author": "Google and Material Components contributors",
+      "url": "https://github.com/material-components/material-components-android",
+      "version": "1.6.1 declared; resolved versions archived",
+      "license": "Apache-2.0",
+      "modified": "Unmodified Maven dependency.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "NOTICE",
+        "docs/LICENSE-Apache-2.0.txt"
+      ]
+    },
+    {
+      "name": "Kotlin",
+      "author": "JetBrains and Kotlin contributors",
+      "url": "https://github.com/JetBrains/kotlin",
+      "version": "2.1.0",
+      "license": "Apache-2.0",
+      "modified": "Unmodified toolchain and standard-library dependencies.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "docs/LICENSE-Apache-2.0.txt"
+      ]
+    },
+    {
+      "name": "kotlinx.coroutines",
+      "author": "JetBrains and contributors",
+      "url": "https://github.com/Kotlin/kotlinx.coroutines",
+      "version": "1.10.1",
+      "license": "Apache-2.0",
+      "modified": "Unmodified Maven dependency.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "docs/LICENSE-Apache-2.0.txt"
+      ]
+    },
+    {
+      "name": "kotlinx.serialization",
+      "author": "JetBrains and contributors",
+      "url": "https://github.com/Kotlin/kotlinx.serialization",
+      "version": "1.3.3 declared; resolved versions archived",
+      "license": "Apache-2.0",
+      "modified": "Unmodified Maven dependency.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "docs/LICENSE-Apache-2.0.txt"
+      ]
+    },
+    {
+      "name": "SnakeYAML",
+      "author": "Andrey Somov, Alexander Maslov and contributors",
+      "url": "https://codeberg.org/snakeyaml/snakeyaml",
+      "version": "2.7",
+      "license": "Apache-2.0",
+      "modified": "Unmodified dependency for safe YAML inspection in DNS override logic.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "app/src/main/assets/licenses/SnakeYAML-Apache-2.0.txt",
+        "app/src/main/assets/licenses/SnakeYAML-NOTICE.txt"
+      ],
+      "jarSha256": "2e194eba45a67dee19a4e272f4a04b18de8054e9f598b094382f6dae0b0e4b5e",
+      "pom": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.7/snakeyaml-2.7.pom"
+    },
+    {
+      "name": "quickie",
+      "author": "Thomas Wirth",
+      "url": "https://github.com/G00fY2/quickie",
+      "version": "1.11.0",
+      "license": "MIT",
+      "modified": "Unmodified upstream QR scanner dependency.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "docs/LICENSE-quickie.txt"
+      ]
+    },
+    {
+      "name": "RikkaX preference multiprocess",
+      "author": "Rikka",
+      "url": "https://github.com/RikkaApps/RikkaX",
+      "version": "1.0.0",
+      "license": "MIT",
+      "modified": "Unmodified upstream cross-process preference dependency.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "docs/LICENSE-RikkaX.txt"
+      ]
+    },
+    {
+      "name": "kaidl",
+      "author": "Kr328",
+      "url": "https://github.com/Kr328/kaidl",
+      "version": "1.15",
+      "license": "MIT",
+      "modified": "Unmodified runtime and build-time Binder interface generator.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "docs/LICENSE-kaidl.txt"
+      ]
+    },
+    {
+      "name": "ZXing",
+      "author": "ZXing authors",
+      "url": "https://github.com/zxing/zxing",
+      "version": "3.5.3",
+      "license": "Apache-2.0",
+      "modified": "Unmodified barcode dependency.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": true,
+      "noticeFiles": [
+        "docs/LICENSE-Apache-2.0.txt"
+      ]
+    },
+    {
+      "name": "Gradle",
+      "author": "Gradle contributors",
+      "url": "https://github.com/gradle/gradle",
+      "version": "8.10.2",
+      "license": "Apache-2.0",
+      "modified": "External build tool; binary distribution not included in source backup.",
+      "obligations": "保留原许可证、版权、NOTICE；对修改的软件标明修改；分发时按相应许可证提供所需源码及说明。",
+      "redistribution": "allowed",
+      "redistributed": false,
+      "noticeFiles": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "selfBuilt": true,
+  "version": "v2.11.37-glass.8",
+  "applicationVersion": "2.11.37.Glass.8.Meta",
+  "versionCode": 211046,
+  "sha256": "25170158f5dcf9852758f39dade5c345acad1aecf0402be7c29d0b5c30251153",
+  "bytes": 93686064,
+  "asset": "ClashMeta-2.11.37-Glass.8-node-sort-arm64.apk",
+  "buildTask": ":app:assembleMetaRelease",
+  "buildStatus": "successful",
+  "vitalLint": "passed",
+  "certificateSha256": "832ac3ef70cdb38964d228eb584d42494a2b08ec6e822a134e6724adfe15a239",
+  "aiContribution": "Glass modifications, build configuration, compilation and packaging",
+  "nativeRuntime": "unchanged prebuilt libraries from input CMFA 2.11.37.Meta APK",
+  "deviceTested": false
+}

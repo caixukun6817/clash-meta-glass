@@ -1,0 +1,23 @@
+{
+  "project": "Clash Meta for Android - Glass UI",
+  "baseVersion": "2.11.37.Meta",
+  "modification": "Four Compose pages, native Miuix cards and switches, Material 3 option, backdrop-blurred floating bottom navigation; added cross-process read-only traffic sampling API. Native proxy engine is unmodified.",
+  "sourceArchiveSha256": "824bc3e61c389c02bb28a54b339829167e154ab568f3d881c503058c2cb699ba",
+  "baseApkSha256": "84be4f17a166a966828f1674a5e9a063211e855c6d066d660c72fc7489b053a4",
+  "nativeRuntime": {
+    "source": "User-provided Clash Meta for Android_2.11.37.Meta.apk",
+    "files": ["lib/arm64-v8a/libclash.so", "lib/arm64-v8a/libbridge.so"],
+    "mode": "unmodified prebuilt runtime; extracted byte-for-byte",
+    "license": "GPL-3.0; retain upstream LICENSE and NOTICE"
+  },
+  "geodata": {
+    "source": "Same user-provided APK",
+    "files": ["ASN.mmdb", "geoip.metadb", "geosite.dat", "BundleMRS.7z"],
+    "mode": "unmodified; no mutable latest downloads during build"
+  },
+  "dependencies": [
+    {"coordinate": "top.yukonga.miuix.kmp:miuix-android:0.3.0", "source": "https://repo.maven.apache.org/maven2/top/yukonga/miuix/kmp/miuix-android/0.3.0/", "license": "Apache-2.0"},
+    {"coordinate": "androidx.compose:compose-bom:2024.12.01", "source": "https://maven.google.com/", "license": "Apache-2.0"},
+    {"coordinate": "androidx.activity:activity-compose:1.9.3", "source": "https://maven.google.com/", "license": "Apache-2.0"}
+  ]
+}

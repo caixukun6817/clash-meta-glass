@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ThemeOverlay" />
+
+    <style name="ThemeOverlay.ControlColorError">
+        <item name="colorControlNormal">?attr/colorError</item>
+        <item name="android:textColor">?attr/colorError</item>
+        <item name="glassColorTextPrimary">?attr/colorError</item>
+        <item name="glassColorAccent">?attr/colorError</item>
+    </style>
+</resources>

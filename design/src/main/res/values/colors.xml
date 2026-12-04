@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_clash_light">#086D9D</color>
+    <color name="color_clash_dark">#86CCF6</color>
+    <color name="color_system_ui_overlay">#F6F8FC</color>
+    <color name="color_light_background">#F6F8FC</color>
+    <color name="color_dark_background">#10151E</color>
+    <color name="color_dark_surface">#1B2635</color>
+    <color name="color_light_clash_stopped">#7B8794</color>
+    <color name="color_light_control_disabled">#D8E1ED</color>
+    <color name="color_dark_control_disabled">#344355</color>
+    <color name="color_error">#FFB00020</color>
+    <color name="glass_light_surface">#EEF4FF</color>
+    <color name="glass_light_text_primary">#18232F</color>
+    <color name="glass_light_text_secondary">#7B8794</color>
+    <color name="glass_light_stroke">#D8E1ED</color>
+    <color name="glass_light_accent_soft">#BFDFF2</color>
+    <color name="glass_light_ripple">#18086D9D</color>
+    <color name="glass_dark_text_primary">#E6EDF6</color>
+    <color name="glass_dark_text_secondary">#98A8BB</color>
+    <color name="glass_dark_stroke">#344355</color>
+    <color name="glass_dark_accent_soft">#314E65</color>
+    <color name="glass_dark_ripple">#2486CCF6</color>
+    <color name="glass_dark_error">#FFB4AB</color>
+</resources>

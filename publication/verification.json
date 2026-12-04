@@ -1,0 +1,38 @@
+{
+  "applicationVersion": "2.11.37.Glass.8.Meta",
+  "releaseBuildIncludingVitalLint": "passed",
+  "selectionHostTests": {
+    "passed": true,
+    "caseCount": 9,
+    "cases": [
+      "selection preserves displayed lists / Default",
+      "selection preserves displayed lists / Title",
+      "selection preserves displayed lists / Delay",
+      "repeat selection keeps displayed order",
+      "rejected patch does not alter UI or query",
+      "readback mismatch retains actual selection and signals failure",
+      "patch exception preserves state",
+      "readback exception preserves state",
+      "concurrent selections serialize patch and readback"
+    ],
+    "productionMethodSha256": "27d9836a107d0f5c5dbed54a0fda904aa54c40536ca13e7bf5c0b0cbef70d351",
+    "mainActivitySha256": "0a18ab2b8f5afa8200272f47ee29de61fbe5777ef5b3853f29ed551c71f26897",
+    "testSha256": "a7fee263abe4f9b1115884e7605849fa558b61a8bc52d6508d24e9b7f9de4bce",
+    "compiler": "Kotlin 2.1.0 / JVM 8",
+    "scope": "Exact extracted production selection method, reduced state model, fake manager, real kotlinx.coroutines Mutex",
+    "deviceTested": false,
+    "composeScrollOrVpnRuntimeTest": "not performed"
+  },
+  "signatureV2": "verified",
+  "zipCrc": "passed",
+  "allNativeLibrariesAligned16KiB": true,
+  "nativeRuntimeAndGeodataUnchanged": true,
+  "sourceSha256": {
+    "app/src/main/java/com/github/kr328/clash/glass/GlassApp.kt": "c339e2d6250e72d93caacfdca764120636bfbe06b5a76b3f7cecce8eb96e23f1",
+    "app/src/main/java/com/github/kr328/clash/glass/GlassState.kt": "5de0dea85465d8bb3100125867ade735a7836a7bd3349178e65f83fdbdbee7e8",
+    "app/src/main/java/com/github/kr328/clash/MainActivity.kt": "0a18ab2b8f5afa8200272f47ee29de61fbe5777ef5b3853f29ed551c71f26897",
+    "build.gradle.kts": "7d7e29be5e620f59f375a16b0f0ecbd5da5196a88c60c2f0e4db88985bd3b2a6"
+  },
+  "deviceTested": false,
+  "installationVisualScrollAndVpnTesting": "not performed"
+}

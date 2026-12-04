@@ -1,0 +1,758 @@
+{
+  "configuration": "metaReleaseRuntimeClasspath",
+  "kind": "resolved Gradle runtime dependency report; not a complete native engine SBOM",
+  "dependencies": [
+    {
+      "module": "androidx.activity:activity",
+      "version": "1.9.3"
+    },
+    {
+      "module": "androidx.activity:activity-compose",
+      "version": "1.9.3"
+    },
+    {
+      "module": "androidx.activity:activity-ktx",
+      "version": "1.9.3"
+    },
+    {
+      "module": "androidx.annotation:annotation",
+      "version": "1.8.1"
+    },
+    {
+      "module": "androidx.annotation:annotation-experimental",
+      "version": "1.4.1"
+    },
+    {
+      "module": "androidx.annotation:annotation-jvm",
+      "version": "1.8.1"
+    },
+    {
+      "module": "androidx.appcompat:appcompat",
+      "version": "1.7.0"
+    },
+    {
+      "module": "androidx.appcompat:appcompat-resources",
+      "version": "1.7.0"
+    },
+    {
+      "module": "androidx.arch.core:core-common",
+      "version": "2.2.0"
+    },
+    {
+      "module": "androidx.arch.core:core-runtime",
+      "version": "2.2.0"
+    },
+    {
+      "module": "androidx.autofill:autofill",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.camera:camera-camera2",
+      "version": "1.4.2"
+    },
+    {
+      "module": "androidx.camera:camera-core",
+      "version": "1.4.2"
+    },
+    {
+      "module": "androidx.camera:camera-lifecycle",
+      "version": "1.4.2"
+    },
+    {
+      "module": "androidx.camera:camera-video",
+      "version": "1.4.2"
+    },
+    {
+      "module": "androidx.camera:camera-view",
+      "version": "1.4.2"
+    },
+    {
+      "module": "androidx.cardview:cardview",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.collection:collection",
+      "version": "1.4.4"
+    },
+    {
+      "module": "androidx.collection:collection-jvm",
+      "version": "1.4.4"
+    },
+    {
+      "module": "androidx.collection:collection-ktx",
+      "version": "1.4.4"
+    },
+    {
+      "module": "androidx.compose.animation:animation",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.animation:animation-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.animation:animation-core",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.animation:animation-core-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.foundation:foundation",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.foundation:foundation-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.foundation:foundation-layout",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.foundation:foundation-layout-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.material3:material3",
+      "version": "1.3.1"
+    },
+    {
+      "module": "androidx.compose.material3:material3-android",
+      "version": "1.3.1"
+    },
+    {
+      "module": "androidx.compose.material3:material3-window-size-class",
+      "version": "1.3.1"
+    },
+    {
+      "module": "androidx.compose.material3:material3-window-size-class-android",
+      "version": "1.3.1"
+    },
+    {
+      "module": "androidx.compose.material:material-icons-core",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.material:material-icons-core-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.material:material-icons-extended",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.material:material-icons-extended-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.material:material-ripple",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.material:material-ripple-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.runtime:runtime",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.runtime:runtime-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.runtime:runtime-saveable",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.runtime:runtime-saveable-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-geometry",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-geometry-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-graphics",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-graphics-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-text",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-text-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-unit",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-unit-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-util",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose.ui:ui-util-android",
+      "version": "1.7.6"
+    },
+    {
+      "module": "androidx.compose:compose-bom",
+      "version": "2024.12.01"
+    },
+    {
+      "module": "androidx.concurrent:concurrent-futures",
+      "version": "1.1.0"
+    },
+    {
+      "module": "androidx.concurrent:concurrent-futures-ktx",
+      "version": "1.1.0"
+    },
+    {
+      "module": "androidx.constraintlayout:constraintlayout",
+      "version": "2.0.1"
+    },
+    {
+      "module": "androidx.constraintlayout:constraintlayout-solver",
+      "version": "2.0.1"
+    },
+    {
+      "module": "androidx.coordinatorlayout:coordinatorlayout",
+      "version": "1.2.0"
+    },
+    {
+      "module": "androidx.core:core",
+      "version": "1.16.0"
+    },
+    {
+      "module": "androidx.core:core-ktx",
+      "version": "1.16.0"
+    },
+    {
+      "module": "androidx.core:core-viewtree",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.cursoradapter:cursoradapter",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.customview:customview",
+      "version": "1.1.0"
+    },
+    {
+      "module": "androidx.customview:customview-poolingcontainer",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.databinding:databinding-adapters",
+      "version": "8.8.0"
+    },
+    {
+      "module": "androidx.databinding:databinding-common",
+      "version": "8.8.0"
+    },
+    {
+      "module": "androidx.databinding:databinding-ktx",
+      "version": "8.8.0"
+    },
+    {
+      "module": "androidx.databinding:databinding-runtime",
+      "version": "8.8.0"
+    },
+    {
+      "module": "androidx.databinding:viewbinding",
+      "version": "8.10.0"
+    },
+    {
+      "module": "androidx.documentfile:documentfile",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.drawerlayout:drawerlayout",
+      "version": "1.1.1"
+    },
+    {
+      "module": "androidx.dynamicanimation:dynamicanimation",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.emoji2:emoji2",
+      "version": "1.3.0"
+    },
+    {
+      "module": "androidx.emoji2:emoji2-views-helper",
+      "version": "1.3.0"
+    },
+    {
+      "module": "androidx.exifinterface:exifinterface",
+      "version": "1.3.2"
+    },
+    {
+      "module": "androidx.fragment:fragment",
+      "version": "1.5.4"
+    },
+    {
+      "module": "androidx.graphics:graphics-path",
+      "version": "1.0.1"
+    },
+    {
+      "module": "androidx.interpolator:interpolator",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.legacy:legacy-support-core-utils",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-common",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-common-java8",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-common-jvm",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-livedata",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-livedata-core",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-livedata-core-ktx",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-process",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-runtime",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-runtime-android",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-runtime-compose",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-runtime-compose-android",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-runtime-ktx",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-runtime-ktx-android",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-service",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-viewmodel",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-viewmodel-android",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-viewmodel-ktx",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.lifecycle:lifecycle-viewmodel-savedstate",
+      "version": "2.8.5"
+    },
+    {
+      "module": "androidx.loader:loader",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.localbroadcastmanager:localbroadcastmanager",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.print:print",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.profileinstaller:profileinstaller",
+      "version": "1.3.1"
+    },
+    {
+      "module": "androidx.recyclerview:recyclerview",
+      "version": "1.2.1"
+    },
+    {
+      "module": "androidx.resourceinspection:resourceinspection-annotation",
+      "version": "1.0.1"
+    },
+    {
+      "module": "androidx.room:room-common",
+      "version": "2.4.2"
+    },
+    {
+      "module": "androidx.room:room-ktx",
+      "version": "2.4.2"
+    },
+    {
+      "module": "androidx.room:room-runtime",
+      "version": "2.4.2"
+    },
+    {
+      "module": "androidx.savedstate:savedstate",
+      "version": "1.2.1"
+    },
+    {
+      "module": "androidx.savedstate:savedstate-ktx",
+      "version": "1.2.1"
+    },
+    {
+      "module": "androidx.sqlite:sqlite",
+      "version": "2.2.0"
+    },
+    {
+      "module": "androidx.sqlite:sqlite-framework",
+      "version": "2.2.0"
+    },
+    {
+      "module": "androidx.startup:startup-runtime",
+      "version": "1.1.1"
+    },
+    {
+      "module": "androidx.tracing:tracing",
+      "version": "1.2.0"
+    },
+    {
+      "module": "androidx.tracing:tracing-ktx",
+      "version": "1.2.0"
+    },
+    {
+      "module": "androidx.transition:transition",
+      "version": "1.2.0"
+    },
+    {
+      "module": "androidx.vectordrawable:vectordrawable",
+      "version": "1.1.0"
+    },
+    {
+      "module": "androidx.vectordrawable:vectordrawable-animated",
+      "version": "1.1.0"
+    },
+    {
+      "module": "androidx.versionedparcelable:versionedparcelable",
+      "version": "1.1.1"
+    },
+    {
+      "module": "androidx.viewpager2:viewpager2",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.viewpager:viewpager",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.window.extensions.core:core",
+      "version": "1.0.0"
+    },
+    {
+      "module": "androidx.window:window",
+      "version": "1.3.0"
+    },
+    {
+      "module": "com.github.kr328.kaidl:kaidl-runtime",
+      "version": "1.15"
+    },
+    {
+      "module": "com.google.android.datatransport:transport-api",
+      "version": "2.2.1"
+    },
+    {
+      "module": "com.google.android.datatransport:transport-backend-cct",
+      "version": "2.3.3"
+    },
+    {
+      "module": "com.google.android.datatransport:transport-runtime",
+      "version": "2.2.6"
+    },
+    {
+      "module": "com.google.android.gms:play-services-base",
+      "version": "18.5.0"
+    },
+    {
+      "module": "com.google.android.gms:play-services-basement",
+      "version": "18.4.0"
+    },
+    {
+      "module": "com.google.android.gms:play-services-mlkit-barcode-scanning",
+      "version": "18.3.1"
+    },
+    {
+      "module": "com.google.android.gms:play-services-tasks",
+      "version": "18.2.0"
+    },
+    {
+      "module": "com.google.android.material:material",
+      "version": "1.6.1"
+    },
+    {
+      "module": "com.google.android.odml:image",
+      "version": "1.0.0-beta1"
+    },
+    {
+      "module": "com.google.auto.value:auto-value-annotations",
+      "version": "1.6.3"
+    },
+    {
+      "module": "com.google.firebase:firebase-annotations",
+      "version": "16.0.0"
+    },
+    {
+      "module": "com.google.firebase:firebase-components",
+      "version": "16.1.0"
+    },
+    {
+      "module": "com.google.firebase:firebase-encoders",
+      "version": "16.1.0"
+    },
+    {
+      "module": "com.google.firebase:firebase-encoders-json",
+      "version": "17.1.0"
+    },
+    {
+      "module": "com.google.guava:listenablefuture",
+      "version": "1.0"
+    },
+    {
+      "module": "com.google.mlkit:barcode-scanning",
+      "version": "17.3.0"
+    },
+    {
+      "module": "com.google.mlkit:barcode-scanning-common",
+      "version": "17.0.0"
+    },
+    {
+      "module": "com.google.mlkit:common",
+      "version": "18.11.0"
+    },
+    {
+      "module": "com.google.mlkit:vision-common",
+      "version": "17.3.0"
+    },
+    {
+      "module": "com.google.mlkit:vision-interfaces",
+      "version": "16.3.0"
+    },
+    {
+      "module": "com.google.zxing:core",
+      "version": "3.5.3"
+    },
+    {
+      "module": "dev.rikka.rikkax.preference:multiprocess",
+      "version": "1.0.0"
+    },
+    {
+      "module": "io.github.g00fy2.quickie:quickie-bundled",
+      "version": "1.11.0"
+    },
+    {
+      "module": "javax.inject:javax.inject",
+      "version": "1"
+    },
+    {
+      "module": "org.jetbrains.androidx.lifecycle:lifecycle-common",
+      "version": "2.8.4"
+    },
+    {
+      "module": "org.jetbrains.androidx.lifecycle:lifecycle-runtime",
+      "version": "2.8.4"
+    },
+    {
+      "module": "org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose",
+      "version": "2.8.4"
+    },
+    {
+      "module": "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel",
+      "version": "2.8.4"
+    },
+    {
+      "module": "org.jetbrains.compose.animation:animation",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.animation:animation-core",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.annotation-internal:annotation",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.collection-internal:collection",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.components:components-resources",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.components:components-resources-android",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.foundation:foundation",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.foundation:foundation-layout",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.material3:material3-window-size-class",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.runtime:runtime",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.runtime:runtime-saveable",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.ui:ui",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.ui:ui-geometry",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.ui:ui-graphics",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.ui:ui-text",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.ui:ui-unit",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.compose.ui:ui-util",
+      "version": "1.7.1"
+    },
+    {
+      "module": "org.jetbrains.kotlin:kotlin-android-extensions-runtime",
+      "version": "2.1.21"
+    },
+    {
+      "module": "org.jetbrains.kotlin:kotlin-parcelize-runtime",
+      "version": "2.1.21"
+    },
+    {
+      "module": "org.jetbrains.kotlin:kotlin-stdlib",
+      "version": "2.1.21"
+    },
+    {
+      "module": "org.jetbrains.kotlin:kotlin-stdlib-common",
+      "version": "2.1.21"
+    },
+    {
+      "module": "org.jetbrains.kotlin:kotlin-stdlib-jdk7",
+      "version": "2.0.21"
+    },
+    {
+      "module": "org.jetbrains.kotlin:kotlin-stdlib-jdk8",
+      "version": "2.0.21"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:atomicfu",
+      "version": "0.23.2"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:atomicfu-jvm",
+      "version": "0.23.2"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:kotlinx-coroutines-android",
+      "version": "1.10.1"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:kotlinx-coroutines-bom",
+      "version": "1.10.1"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:kotlinx-coroutines-core",
+      "version": "1.10.1"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm",
+      "version": "1.10.1"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:kotlinx-serialization-core",
+      "version": "1.3.3"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm",
+      "version": "1.3.3"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:kotlinx-serialization-json",
+      "version": "1.3.3"
+    },
+    {
+      "module": "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm",
+      "version": "1.3.3"
+    },
+    {
+      "module": "org.jetbrains:annotations",
+      "version": "23.0.0"
+    },
+    {
+      "module": "org.jspecify:jspecify",
+      "version": "1.0.0"
+    },
+    {
+      "module": "top.yukonga.miuix.kmp:miuix-android",
+      "version": "0.3.0"
+    }
+  ]
+}

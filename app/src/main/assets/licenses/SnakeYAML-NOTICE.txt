@@ -1,0 +1,8 @@
+SnakeYAML 2.7
+License: Apache-2.0
+Maven coordinates: org.yaml:snakeyaml:2.7
+Source: https://codeberg.org/snakeyaml/snakeyaml
+Source tag: snakeyaml-2.7
+Full license: SnakeYAML-Apache-2.0.txt
+
+Used to inspect the DNS section of local configuration files safely; user configurations are never rewritten.

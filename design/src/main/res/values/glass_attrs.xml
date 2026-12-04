@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="glassColorBackground" format="color" />
+    <attr name="glassColorSurface" format="color" />
+    <attr name="glassColorTextPrimary" format="color" />
+    <attr name="glassColorTextSecondary" format="color" />
+    <attr name="glassColorStroke" format="color" />
+    <attr name="glassColorAccent" format="color" />
+    <attr name="glassColorAccentSoft" format="color" />
+    <attr name="glassColorRipple" format="color" />
+</resources>

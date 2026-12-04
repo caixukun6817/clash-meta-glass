@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <data>
+        <variable name="master" type="com.github.kr328.clash.design.FilesDesign" />
+        <variable name="self" type="android.app.Dialog" />
+        <variable name="file" type="com.github.kr328.clash.design.model.File" />
+        <variable name="currentInBase" type="boolean" />
+        <variable name="configurationEditable" type="boolean" />
+        <import type="android.view.View" />
+    </data>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:color/transparent"
+        android:paddingHorizontal="8dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="8dp">
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:scrollbars="none">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <com.github.kr328.clash.design.view.LargeActionLabel
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="@{() -&gt; master.requestImport(self, file)}"
+                    android:padding="2dp"
+                    android:visibility="@{!file.isDirectory &amp;&amp; (!currentInBase || configurationEditable) ? View.VISIBLE : View.GONE}"
+                    app:icon="@drawable/ic_baseline_get_app"
+                    app:text="@string/import_"
+                    android:background="@drawable/glass_row"
+                    android:minHeight="56dp"
+                    android:layout_marginVertical="3dp" />
+                <com.github.kr328.clash.design.view.LargeActionLabel
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="@{() -&gt; master.requestExport(self, file)}"
+                    android:padding="2dp"
+                    android:visibility="@{!file.isDirectory &amp;&amp; file.size &gt; 0 ? View.VISIBLE : View.GONE}"
+                    app:icon="@drawable/ic_baseline_publish"
+                    app:text="@string/export"
+                    android:background="@drawable/glass_row"
+                    android:minHeight="56dp"
+                    android:layout_marginVertical="3dp" />
+                <com.github.kr328.clash.design.view.LargeActionLabel
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="@{() -&gt; master.requestRename(self, file)}"
+                    android:padding="2dp"
+                    android:visibility="@{!currentInBase ? View.VISIBLE : View.GONE}"
+                    app:icon="@drawable/ic_baseline_edit"
+                    app:text="@string/rename"
+                    android:background="@drawable/glass_row"
+                    android:minHeight="56dp"
+                    android:layout_marginVertical="3dp" />
+                <com.github.kr328.clash.design.view.LargeActionLabel
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:onClick="@{() -&gt; master.requestDelete(self, file)}"
+                    android:padding="2dp"
+                    android:theme="@style/ThemeOverlay.ControlColorError"
+                    android:visibility="@{!currentInBase ? View.VISIBLE : View.GONE}"
+                    app:icon="@drawable/ic_outline_delete"
+                    app:text="@string/delete"
+                    android:background="@drawable/glass_row"
+                    android:minHeight="56dp"
+                    android:layout_marginVertical="3dp" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</layout>
